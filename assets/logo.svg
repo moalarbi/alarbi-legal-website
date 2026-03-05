@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Scale of justice icon -->
+  <circle cx="30" cy="30" r="28" fill="#0B1220"/>
+  <path d="M30 10 L30 50" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 18 L42 18" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 18 L12 32 C12 38 24 38 24 32 Z" stroke="#C9A227" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+  <path d="M42 18 L36 32 C36 38 48 38 48 32 Z" stroke="#C9A227" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+  <!-- Text -->
+  <text x="68" y="24" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0B1220">مكتب العربي</text>
+  <text x="68" y="42" font-family="Arial, sans-serif" font-size="10" fill="#C9A227">للخدمات القانونية</text>
+</svg>
